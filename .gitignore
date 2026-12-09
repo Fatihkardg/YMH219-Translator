@@ -1,0 +1,39 @@
+# Visual Studio / .NET build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# IDE
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# Local secrets / config (if an API key is ever added)
+appsettings.local.json
+.env
+*.secrets.json
+
+# Exported translation history files
+ceviri_gecmisi_*.txt
+ceviri_gecmisi_*.csv
+*.log
